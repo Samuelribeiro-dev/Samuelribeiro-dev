@@ -2,9 +2,7 @@
 
 **`Desenvolvedora FullStack`**
 
-Meu nome é **Samuel de Jesus Ribeiro**, tenho 20 anos e sou uma pessoa apaixonada por tecnologia e inovação. Tenho grande interesse pela área de desenvolvimento e estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e transformar ideias em projetos.
-
-Acredito que a tecnologia é uma ferramenta capaz de criar oportunidades e conectar pessoas. Também compartilho meu interesse pelo universo tecnológico através do Instagram, no perfil [Samuell.djr](https://www.instagram.com/samuell.djr/), onde expresso um pouco da minha presença no ambiente digital.
+Meu nome é **Samuel de Jesus Ribeiro**, tenho 20 anos e sou uma pessoa apaixonada por tecnologia e inovação. Tenho grande interesse pela área de desenvolvimento e estou sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e transformar ideias em projetos. Acredito que a tecnologia é uma ferramenta capaz de criar oportunidades e conectar pessoas. Também compartilho meu interesse pelo universo tecnológico através do Instagram, no perfil [Samuell.djr](https://www.instagram.com/samuell.djr/), onde expresso um pouco da minha presença no ambiente digital.
 
 ---
 
